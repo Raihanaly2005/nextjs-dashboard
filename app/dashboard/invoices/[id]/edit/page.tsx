@@ -1,6 +1,8 @@
 import Breadcrumbs from '@/app/ui/invoices/breadcrumbs';
 import { fetchInvoiceById, fetchCustomers } from '@/app/lib/data';
 import EditInvoiceForm from '@/app/ui/invoices/edit-form';
+export const dynamic = "force-dynamic";
+
 
 export default async function Page({ params }: any) {
   const id = params.id;
